@@ -26,11 +26,11 @@ const sections = [
   },
   {
     h: 'Changing or cancelling an appointment',
-    p: '[Cancellation and rescheduling policy]',
+    p: 'Ask your enquiry on provided number for cancelling or charging policy.',
   },
   {
     h: 'Fees and refunds',
-    p: 'This website does not take payments. Ask us about fees before your visit. [Payment and refund policy]',
+    p: 'This website does not take payments. Ask us about fees before your visit.',
   },
   {
     h: 'Medical store',
@@ -54,7 +54,7 @@ const sections = [
   },
   {
     h: 'Changes and governing law',
-    p: 'We may update these terms, and the date at the top shows the latest version. These terms are governed by the laws of India. Disputes will be handled by the courts of [City for legal disputes].',
+    p: 'We may update these terms, and the date at the top shows the latest version. These terms are governed by the laws of India. Disputes will be handled by the courts.',
   },
   {
     h: 'Contact us',
