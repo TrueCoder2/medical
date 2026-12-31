@@ -10,7 +10,7 @@ const doctors = [
     initials: 'HB',
     role: 'Physician',
     qualification: 'BHMS',
-    qualificationFull: 'Bachelor of Homeopathic Medicine and Surgery',
+    qualificationFull: 'Bachelor of Homeopathic Medicine and Surgery,(वरिष्ठ चिकित्सा अधिकारी)',
     hours: ['10 AM to 2 PM', '5 PM to 9 PM'],
     photo: { src: '/photos/dr-hemlata-bharti.webp', alt: 'Illustrated portrait of Dr. Hemlata Bharti' },
     links: [], // e.g. [{ label: 'LinkedIn', href: 'https://...' }]
@@ -30,7 +30,7 @@ const doctors = [
     initials: 'AS',
     role: 'Physician',
     qualification: 'MBBS, MD',
-    qualificationFull: 'Doctor of Medicine, [MD speciality]',
+    qualificationFull: 'Doctor of Medicine, (वरिष्ठ चिकित्सा अधिकारी)',
     hours: ['10 AM to 2 PM', '5 PM to 9 PM'],
     photo: { src: '/photos/dr-anil-sharma.webp', alt: 'Illustrated portrait of Dr. Anil Sharma' },
     links: [],
