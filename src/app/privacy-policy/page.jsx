@@ -30,7 +30,7 @@ const sections = [
   },
   {
     h: 'How long we keep information',
-    p: 'We keep appointment messages for [Retention period]. Patient records are kept for as long as medical record rules require.',
+    p: 'We keep appointment messages for some period. Patient records are kept for as long as medical record rules require.',
   },
   {
     h: 'Your choices',
